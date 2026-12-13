@@ -4,3 +4,9 @@
 *.json
 *.pyc
 __pycache__/
+
+# Per-inventory folders live beside inventory.py and hold personal data. Their
+# config, database and log files are covered above; these keep the per-inventory
+# About pages out of git too. The About templates at the root still belong in it.
+/*/About
+/*/AboutDefault
