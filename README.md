@@ -23,6 +23,20 @@ Written in Python 3 using `curses` — zero external dependencies.
 - **All data stays local** — plain CSV and JSON files you can open in any
   spreadsheet. Automatic `.bak` backup on every save.
 
+## Screenshots
+
+| Manager | Inventory splash |
+| --- | --- |
+| ![Manager screen listing inventories](screenshots/01-launcher.png) | ![Inventory splash screen](screenshots/02-splash.png) |
+
+| Inventory list | Custom fields settings |
+| --- | --- |
+| ![Inventory list](screenshots/03-inventory.png) | ![Custom fields settings](screenshots/04-custom-fields.png) |
+
+| Theming settings | System settings |
+| --- | --- |
+| ![Theming settings](screenshots/05-theme.png) | ![System settings](screenshots/06-system-settings.png) |
+
 ## Requirements
 
 - Python 3 (uses only the standard library, including `curses`)
